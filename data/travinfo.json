@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-28T12:58:46.039Z",
+ "opdateret": "2026-11-29T13:22:39.149Z",
  "traener": {
   "foedt": 1995,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 181,
+   "starter": 184,
    "sejre": 11,
    "toer": 25,
-   "treer": 28,
+   "treer": 29,
    "procent": 6,
-   "praemier": 425250
+   "praemier": 431750
   },
   {
    "aar": 2025,
@@ -3107,6 +3107,42 @@
  ],
  "kommende": [],
  "kuskResultater": [
+  {
+   "id": "838450-652334",
+   "dato": "2026-11-28",
+   "bane": "Ål",
+   "loeb": 6,
+   "hestId": 652334,
+   "hest": "Keep Up Laser",
+   "placering": "3",
+   "tid": "14,3a",
+   "distance": 1640,
+   "praemie": 3000
+  },
+  {
+   "id": "838449-656260",
+   "dato": "2026-11-28",
+   "bane": "Ål",
+   "loeb": 4,
+   "hestId": 656260,
+   "hest": "Mikannika",
+   "placering": "4",
+   "tid": "19,0a",
+   "distance": 2140,
+   "praemie": 2000
+  },
+  {
+   "id": "838458-644832",
+   "dato": "2026-11-28",
+   "bane": "Ål",
+   "loeb": 2,
+   "hestId": 644832,
+   "hest": "Gaia Ulkær",
+   "placering": "5",
+   "tid": "18,2a",
+   "distance": 2140,
+   "praemie": 1500
+  },
   {
    "id": "838317-654277",
    "dato": "2026-11-18",
@@ -6372,30 +6408,5 @@
    "praemie": 7500
   }
  ],
- "kuskKommende": [
-  {
-   "dato": "2026-11-28",
-   "bane": "Ål",
-   "loeb": 2,
-   "hestId": 644832,
-   "hest": "Gaia Ulkær",
-   "traener": "Poul Bentsen"
-  },
-  {
-   "dato": "2026-11-28",
-   "bane": "Ål",
-   "loeb": 4,
-   "hestId": 656260,
-   "hest": "Mikannika",
-   "traener": "Annika Maria Hansen"
-  },
-  {
-   "dato": "2026-11-28",
-   "bane": "Ål",
-   "loeb": 6,
-   "hestId": 652334,
-   "hest": "Keep Up Laser",
-   "traener": "Agnete Toftegård"
-  }
- ]
+ "kuskKommende": []
 }
