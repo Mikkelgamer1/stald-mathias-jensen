@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-29T13:22:39.149Z",
+ "opdateret": "2026-11-30T15:25:10.283Z",
  "traener": {
   "foedt": 1995,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -1197,18 +1197,6 @@
    "praemie": 1100
   },
   {
-   "id": "819424-643041",
-   "dato": "2023-11-12",
-   "bane": "Ch",
-   "loeb": 3,
-   "hestId": 643041,
-   "hest": "Fit For Fight",
-   "placering": "0",
-   "tid": "16,9g",
-   "distance": 2040,
-   "praemie": 0
-  },
-  {
    "id": "819424-645042",
    "dato": "2023-11-12",
    "bane": "Ch",
@@ -1218,6 +1206,18 @@
    "placering": "0",
    "tid": "15,2g",
    "distance": 2060,
+   "praemie": 0
+  },
+  {
+   "id": "819424-643041",
+   "dato": "2023-11-12",
+   "bane": "Ch",
+   "loeb": 3,
+   "hestId": 643041,
+   "hest": "Fit For Fight",
+   "placering": "0",
+   "tid": "16,9g",
+   "distance": 2040,
    "praemie": 0
   },
   {
