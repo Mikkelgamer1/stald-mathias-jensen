@@ -41,10 +41,11 @@ const BILLEDER = {
   'smil': [1.501, 600, 800],                     // Mathias med vinderbuket, Aalborg 2021 (travet.dk)
   'buket': [1.501, 600, 800],                    // Mathias med vinderbuket, Aalborg 2021 (travet.dk)
   'nr9': [1.501, 600, 800],                      // Mathias i løb, Aalborg december 2023 (travet.dk)
-  'liga': [1.501, 600, 800],                     // Mathias bag Liga, Aalborg 9/10-2026 (travet.dk)
+  'liga': [1.501, 600, 800],
+  'sejr': [1.516, 600, 820],                     // Mathias med Fit For Fight efter sejren i Derby Weekenden 2021 (fra Mikkel 4.12.2026; kun den hvide kant er skåret væk)                     // Mathias bag Liga, Aalborg 9/10-2026 (travet.dk)
 };
 // Fotograf pr. foto – navnet står ved billedet på siden.
-const FOTOGRAF = { karlo: 'Ole Hindby', lulu: 'Ole Hindby', pokaler: 'Burt Seeger', smil: 'Hesselborg Foto', buket: 'Hesselborg Foto', nr9: 'Hesselborg Foto', liga: 'Hesselborg Foto' };
+const FOTOGRAF = { karlo: 'Ole Hindby', lulu: 'Ole Hindby', pokaler: 'Burt Seeger', smil: 'Hesselborg Foto', buket: 'Hesselborg Foto', nr9: 'Hesselborg Foto', liga: 'Hesselborg Foto', sejr: 'Burt Seeger' };
 // Hvilket foto der vises i hvilket felt (felt → foto)
 const FELT = { hero: 'karlo', mathias: 'pokaler', portraet: 'smil', loeb: 'liga', resultater: 'lulu', heste: 'karlo', baand: 'lulu', kontakt: 'buket', stald: 'nr9' };
 const foto = (navn) => FELT[navn] ?? navn;
@@ -594,6 +595,7 @@ ${sidehoved({
       <p data-vis>I 2023 vandt han DM for amatørkuske på Fyens Væddeløbsbane efter en tæt kamp, og ved NM for amatørkuske i Finland i 2024 blev han bedste dansker – kun ét point fra bronze. Samme år blev han jockey hos træner Kaj Jensen.</p>
       <p data-vis>I ${o.kuskSaeson.aar} har han kørt ${o.kuskSaeson.starter} løb, vundet ${o.kuskSaeson.sejre} og været blandt de tre første ${o.kuskSaeson.sejre + o.kuskSaeson.toer + o.kuskSaeson.treer} gange.${o.banerIAar.length > 1 ? ` Løbene er kørt i ${dkListe(o.banerIAar)}.` : ''}</p>
       <p data-vis>Over de seneste ${o.kuskIalt.aar} sæsoner er det blevet til ${nf(o.kuskIalt.starter)} starter og ${o.kuskIalt.sejre} sejre som kusk.</p>
+      ${figur('sejr', 'Mathias Jensen i grøn dragt med Fit For Fight og en glad kvinde med vinderbuket efter sejren i Derby Weekenden 2021', `Fit For Fight i Derby Weekenden 2021 – en sejr, der betyder rigtig meget. ${esc(fotokredit('sejr'))}`, { sizes: '(min-width: 961px) 45vw, 92vw' })}
 
       <h2 data-vis>Træneren</h2>
       <p class="indled" data-vis>I 2026 fik Mathias A-licens og tog springet til egen stald i ${SITE.by}.</p>
