@@ -9,13 +9,13 @@ export const SITE = {
   // Telefon og adresse fra Dansk Hestevæddeløbs licensregister (tjekket 25.11.2026); Mathias har sagt ok til, at de står på siden.
   telefon: '+45 24 21 11 18',
   email: '',  // ← mangler
-  firma: '',  // ← mangler: navn og CVR skal stå på siden efter e-handelsloven § 7, hvis han driver virksomhed
-  cvr: '',    // ← mangler
-  gade: 'Rold Bavnehøjvej 2',
+  firma: 'Travtræner Mathias Jensen', // enkeltmandsvirksomhed, startet 29.10.2026 (CVR via proff.dk 4.12.2026)  // ← mangler: navn og CVR skal stå på siden efter e-handelsloven § 7, hvis han driver virksomhed
+  cvr: '46887735',    // ← mangler
+  gade: 'Rold Bavnehøjvej 6', // CVR-adressen, bekræftet af Mikkel 4.12.2026 (licensregistret siger nr. 2)
   postnr: '9510',
   by: 'Arden',
   travinfo: 'https://travinfo.dk/licenseholder-tabs/505281',
-  kort: 'https://www.google.com/maps/search/?api=1&query=Rold+Bavneh%C3%B8jvej+2%2C+9510+Arden',
+  kort: 'https://www.google.com/maps/search/?api=1&query=Rold+Bavneh%C3%B8jvej+6%2C+9510+Arden',
 };
 // Felter, der mangler, før siden kan gå live – build.mjs skriver dem ud ved hver bygning.
 export const MANGLER = [!SITE.email && 'e-mail', !SITE.cvr && 'CVR og firmanavn', 'domæne'].filter(Boolean);
@@ -42,7 +42,7 @@ const BILLEDER = {
   'buket': [1.501, 600, 800],                    // Mathias med vinderbuket, Aalborg 2021 (travet.dk)
   'nr9': [1.501, 600, 800],                      // Mathias i løb, Aalborg december 2023 (travet.dk)
   'liga': [1.501, 600, 800],
-  'sejr': [1.516, 600, 820],                     // Mathias med Fit For Fight efter sejren i Derby Weekenden 2021 (fra Mikkel 4.12.2026; kun den hvide kant er skåret væk)                     // Mathias bag Liga, Aalborg 9/10-2026 (travet.dk)
+  'sejr': [1.516, 600, 820],                     // Mathias med Fit For Fight efter sejren i Derby Weekenden 2021 (fra Mikkel 4.12.2026, brugt med Burt Seegers tilladelse; kun den hvide kant er skåret væk)                     // Mathias bag Liga, Aalborg 9/10-2026 (travet.dk)
 };
 // Fotograf pr. foto – navnet står ved billedet på siden.
 const FOTOGRAF = { karlo: 'Ole Hindby', lulu: 'Ole Hindby', pokaler: 'Burt Seeger', smil: 'Hesselborg Foto', buket: 'Hesselborg Foto', nr9: 'Hesselborg Foto', liga: 'Hesselborg Foto', sejr: 'Burt Seeger' };
@@ -595,7 +595,7 @@ ${sidehoved({
       <p data-vis>I 2023 vandt han DM for amatørkuske på Fyens Væddeløbsbane efter en tæt kamp, og ved NM for amatørkuske i Finland i 2024 blev han bedste dansker – kun ét point fra bronze. Samme år blev han jockey hos træner Kaj Jensen.</p>
       <p data-vis>I ${o.kuskSaeson.aar} har han kørt ${o.kuskSaeson.starter} løb, vundet ${o.kuskSaeson.sejre} og været blandt de tre første ${o.kuskSaeson.sejre + o.kuskSaeson.toer + o.kuskSaeson.treer} gange.${o.banerIAar.length > 1 ? ` Løbene er kørt i ${dkListe(o.banerIAar)}.` : ''}</p>
       <p data-vis>Over de seneste ${o.kuskIalt.aar} sæsoner er det blevet til ${nf(o.kuskIalt.starter)} starter og ${o.kuskIalt.sejre} sejre som kusk.</p>
-      ${figur('sejr', 'Mathias Jensen i grøn dragt med Fit For Fight og en glad kvinde med vinderbuket efter sejren i Derby Weekenden 2021', `Fit For Fight i Derby Weekenden 2021 – en sejr, der betyder rigtig meget. ${esc(fotokredit('sejr'))}`, { sizes: '(min-width: 961px) 45vw, 92vw' })}
+      ${figur('sejr', 'Mathias Jensen i grøn dragt med Fit For Fight og en glad kvinde med vinderbuket efter sejren i Derby Weekenden 2021', `Fit For Fight i Derby Weekenden 2021. ${esc(fotokredit('sejr'))}`, { sizes: '(min-width: 961px) 45vw, 92vw' })}
 
       <h2 data-vis>Træneren</h2>
       <p class="indled" data-vis>I 2026 fik Mathias A-licens og tog springet til egen stald i ${SITE.by}.</p>

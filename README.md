@@ -48,7 +48,8 @@ Kun rigtige, uredigerede fotos – ingen AI. Mathias' Facebook bruges ikke.
 | Oplysning | Kilde |
 | --- | --- |
 | Fødselsår, licens (A1), hjemmebane, farver, statistik, træningsliste, resultater | Dansk Hestevæddeløb / travinfo.dk, licens 505281 |
-| Telefon og adresse | Dansk Hestevæddeløbs licensregister (tjekket 25.11.2026), godkendt af Mathias |
+| Telefon | Dansk Hestevæddeløbs licensregister (tjekket 25.11.2026), godkendt af Mathias |
+| Adresse, firmanavn og CVR | CVR-registret via proff.dk (4.12.2026), bekræftet af Mikkel |
 | A-licens og egen stald i 2026 | Mathias (via Mikkel) |
 | Amatørchampion 2016, EM 2017, Årets Komet 2021, DM for amatørkuske 2023, jockey hos Kaj Jensen, Fit For Fight død | travservice.dk (2017–2026) |
 | NM for amatørkuske 2024 (bedste dansker) | travservice.dk og danskhv.dk april 2024 |
