@@ -8,7 +8,7 @@ export const SITE = {
   licens: 505281,
   // Telefon og adresse fra Dansk Hestevæddeløbs licensregister (tjekket 25.11.2026); Mathias har sagt ok til, at de står på siden.
   telefon: '+45 24 21 11 18',
-  email: '',  // ← mangler
+  email: 'mathiasjensen2421@outlook.dk', // fra Mikkel 4.12.2026
   firma: 'Travtræner Mathias Jensen', // enkeltmandsvirksomhed, startet 29.10.2026 (CVR via proff.dk 4.12.2026)  // ← mangler: navn og CVR skal stå på siden efter e-handelsloven § 7, hvis han driver virksomhed
   cvr: '46887735',    // ← mangler
   gade: 'Rold Bavnehøjvej 6', // CVR-adressen, bekræftet af Mikkel 4.12.2026 (licensregistret siger nr. 2)
@@ -810,7 +810,7 @@ ${sidehoved({
   alt: 'Mathias Jensen med vinderbuket i Aalborg',
   pos: '68% 35%',
   posBred: '50% 100%', // al beskæringen i toppen
-  luft: 'clamp(210px, 22vw, 360px)', // teksten lidt højere end på de andre sider
+  luft: 'clamp(160px, 17vw, 280px)', // teksten lidt højere end på de andre sider
 })}
 
 <section class="sek">
