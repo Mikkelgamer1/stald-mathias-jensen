@@ -328,8 +328,8 @@ ${bund(o)}
 // På smalle og stående skærme ligger det høje billede altid bag teksten.
 // `helt`: på liggende skærme får sidehovedet samme format som det brede billede, så fotoet ses i fuld størrelse.
 // Et tal under 1 (fx .9) er den del af fotoets højde, der vises – resten skæres af i bunden med posBred '50% 0%'.
-const sidehoved = ({ oje, h1, tekst, billede, bred, alt, pos = '50% 30%', posBred = '50% 30%', kredit = fotokredit(bred ?? billede), helt = false }) => `
-<section class="sidehoved${bred ? ' sidehoved--fuld' : ''}${bred && helt ? ' sidehoved--helt' : ''}"${bred && helt ? ` style="--ratio:${(forhold(bred) / (helt === true ? 1 : helt)).toFixed(3)}"` : ''}>
+const sidehoved = ({ oje, h1, tekst, billede, bred, alt, pos = '50% 30%', posBred = '50% 30%', kredit = fotokredit(bred ?? billede), helt = false, luft }) => `
+<section class="sidehoved${bred ? ' sidehoved--fuld' : ''}${bred && helt ? ' sidehoved--helt' : ''}"${bred && helt ? ` style="--ratio:${(forhold(bred) / (helt === true ? 1 : helt)).toFixed(3)}${luft ? `;--tekst-luft:${luft}` : ''}"` : ''}>
   <picture class="sidehoved__billede" style="--pos:${pos};--pos-bred:${posBred}">${bred ? `
     <source media="(max-aspect-ratio: 1/1)" srcset="${srcset(billede)}" sizes="100vw">` : ''}
     ${img(bred ?? billede, alt, { sizes: bred ? '100vw' : '(min-width: 961px) 50vw, 100vw', lazy: false, pos: null })}
@@ -570,6 +570,7 @@ ${sidehoved({
   alt: 'Mathias Jensen med vinderbuket i Aalborg',
   pos: '68% 35%',
   posBred: '50% 64%', // 18 / (18 + 10) = 64 %: mest skåret i toppen
+  luft: 'clamp(40px, 4.5vw, 80px)', // teksten lavere end på Resultater
 })}
 
 <section class="sek">
@@ -666,11 +667,12 @@ ${sidehoved({
   h1: 'Heste <em>i<br>træning</em>',
   tekst: `${flertal(o.heste.length, 'hest', 'heste')} står lige nu på træningslisten hos Mathias Jensen. Listen kommer direkte fra Dansk Hestevæddeløb og følger automatisk med, når heste kommer til eller rejser videre.`,
   billede: 'heste',
-  bred: 'heste', // hele fotoet i fuld bredde på liggende skærme
-  helt: true,
+  bred: 'heste', // fotoet i fuld bredde på liggende skærme
+  helt: .8, // viser 80 % af fotoets højde: 20 % skæres af i toppen (publikum og træer)
   alt: 'Mathias Jensen bag Karlo på Jydsk Væddeløbsbane',
   pos: '16% 45%', // mobil: Mathias til venstre i fotoet
-  posBred: '50% 50%',
+  posBred: '50% 100%', // al beskæringen i toppen
+  luft: 'clamp(120px, 13vw, 220px)', // teksten lidt lavere end på de andre sider
 })}
 ${o.fotoheste.length ? `
 <section class="sek sek--tone">
@@ -701,13 +703,13 @@ const resultater = (o, data) => `
 ${sidehoved({
   oje: 'Resultater',
   h1: 'Mathias’ <em>resultater</em>',
-  tekst: `Seneste løb som kusk og træner, næste kørsler og sæsonens tal. Data kommer fra Dansk Hestevæddeløb og er senest opdateret ${o.opdateret}.`,
+  tekst: `Seneste løb som kusk og træner, næste kørsler og sæsonens tal.`,
   billede: 'resultater',
-  bred: 'resultater', // hele fotoet i fuld bredde på liggende skærme
-  helt: true,
+  bred: 'resultater', // fotoet i fuld bredde på liggende skærme
+  helt: .92, // viser 92 % af fotoets højde: 8 % skæres af i toppen (publikum og træer)
   alt: 'Mathias Jensen bag Lulu på Jydsk Væddeløbsbane',
   pos: '30% 45%', // mobil: Mathias til venstre i fotoet
-  posBred: '50% 50%',
+  posBred: '50% 100%', // al beskæringen i toppen
 })}
 
 <section class="sek sek--tone sek--smal sek--taet-bund">
@@ -803,11 +805,12 @@ ${sidehoved({
   h1: 'Kontakt <em>Mathias</em>',
   tekst: `Skal din hest have en kusk, eller har du en hest, der skal i træning? Ring eller send en sms${SITE.email ? ' eller en mail' : ''}.`,
   billede: 'kontakt',
-  bred: 'kontakt', // hele fotoet i fuld bredde på liggende skærme
-  helt: true,
+  bred: 'kontakt', // fotoet i fuld bredde på liggende skærme
+  helt: .9, // viser 90 % af fotoets højde: 10 % skæres af i toppen
   alt: 'Mathias Jensen med vinderbuket i Aalborg',
   pos: '68% 35%',
-  posBred: '50% 50%',
+  posBred: '50% 100%', // al beskæringen i toppen
+  luft: 'clamp(210px, 22vw, 360px)', // teksten lidt højere end på de andre sider
 })}
 
 <section class="sek">

@@ -394,7 +394,7 @@ aside .valg { margin-top: 20px; }
 .sidehoved--enkel { min-height: 100svh; align-items: center; }
 .sidehoved--enkel .sidehoved__tekst { max-width: none; }
 /* Billedet står i sit eget højformat i fuld højde – helt uden overgang. Bredden stopper før logoet i midten. */
-@media (min-aspect-ratio: 1/1) { .sidehoved--helt { min-height: 0; aspect-ratio: var(--ratio); } }
+@media (min-aspect-ratio: 1/1) { .sidehoved--helt { min-height: 0; aspect-ratio: var(--ratio); } .sidehoved--helt .sidehoved__tekst { padding-bottom: var(--tekst-luft, clamp(170px, 18vw, 300px)); } }
 .sidehoved__kredit { position: absolute; right: var(--kant); bottom: 12px; margin: 0; font: 500 .68rem/1 var(--sans); letter-spacing: .04em; color: rgba(255, 255, 255, .7); text-shadow: 0 1px 6px rgba(11, 20, 16, .7); }
 .sidehoved__billede { position: absolute; inset: 0 0 0 auto; z-index: -1; height: 100%; aspect-ratio: 3 / 4; max-width: calc(50% - 64px); }
 .sidehoved__billede img { width: 100%; height: 100%; object-fit: cover; object-position: var(--pos); animation: zoom 2.4s var(--ease) both; }
@@ -408,7 +408,7 @@ aside .valg { margin-top: 20px; }
 @media (max-aspect-ratio: 1/1) { .sidehoved--fuld .sidehoved__billede img { object-position: var(--pos); } }
 /* Den bløde skygge ses ikke på den mørke flade; den holder overskriften læselig dér, hvor den rækker ind over billedet. */
 .sidehoved h1 { font-size: clamp(2.6rem, 6.9vw, 6.3rem); line-height: .88; letter-spacing: -.022em; text-shadow: 0 0 48px rgba(11, 20, 16, .6), 0 0 14px rgba(11, 20, 16, .35); }
-.sidehoved .indled { max-width: min(600px, 44vw); margin-top: clamp(14px, 1.6vw, 22px); font-size: clamp(1rem, 1.3vw, 1.2rem); color: rgba(255, 255, 255, .84); }
+.sidehoved .indled { max-width: min(600px, 44vw); margin-top: clamp(6px, .7vw, 10px); font-size: clamp(1rem, 1.3vw, 1.2rem); color: rgba(255, 255, 255, .84); }
 .sidehoved .knap { margin-top: 12px; }
 .sidehoved__tekst > *, .sidehoved__tekst h1 { animation: op 1s var(--ease) both; }
 .sidehoved__tekst > :nth-child(2) { animation-delay: .1s; }
