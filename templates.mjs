@@ -668,11 +668,11 @@ ${sidehoved({
   tekst: `${flertal(o.heste.length, 'hest', 'heste')} står lige nu på træningslisten hos Mathias Jensen. Listen kommer direkte fra Dansk Hestevæddeløb og følger automatisk med, når heste kommer til eller rejser videre.`,
   billede: 'heste',
   bred: 'heste', // fotoet i fuld bredde på liggende skærme
-  helt: .8, // viser 80 % af fotoets højde: 20 % skæres af i toppen (publikum og træer)
+  helt: .72, // viser 72 % af fotoets højde: 20 % skæres af i toppen og 8 % i bunden
   alt: 'Mathias Jensen bag Karlo på Jydsk Væddeløbsbane',
   pos: '16% 45%', // mobil: Mathias til venstre i fotoet
-  posBred: '50% 100%', // al beskæringen i toppen
-  luft: 'clamp(120px, 13vw, 220px)', // teksten lidt lavere end på de andre sider
+  posBred: '50% 71%', // 20 / (20 + 8) = 71 %
+  luft: 'clamp(50px, 5.5vw, 95px)', // Heste har sin egen afstand
 })}
 ${o.fotoheste.length ? `
 <section class="sek sek--tone">
@@ -706,10 +706,11 @@ ${sidehoved({
   tekst: `Seneste løb som kusk og træner, næste kørsler og sæsonens tal.`,
   billede: 'resultater',
   bred: 'resultater', // fotoet i fuld bredde på liggende skærme
-  helt: .92, // viser 92 % af fotoets højde: 8 % skæres af i toppen (publikum og træer)
+  helt: .76, // viser 76 % af fotoets højde: 8 % skæres af i toppen og 16 % i bunden
   alt: 'Mathias Jensen bag Lulu på Jydsk Væddeløbsbane',
   pos: '30% 45%', // mobil: Mathias til venstre i fotoet
-  posBred: '50% 100%', // al beskæringen i toppen
+  posBred: '50% 33%', // 8 / (8 + 16) = 33 %
+  luft: 'clamp(60px, 6.5vw, 110px)', // Resultater har sin egen afstand
 })}
 
 <section class="sek sek--tone sek--smal sek--taet-bund">
@@ -806,11 +807,11 @@ ${sidehoved({
   tekst: `Skal din hest have en kusk, eller har du en hest, der skal i træning? Ring eller send en sms${SITE.email ? ' eller en mail' : ''}.`,
   billede: 'kontakt',
   bred: 'kontakt', // fotoet i fuld bredde på liggende skærme
-  helt: .9, // viser 90 % af fotoets højde: 10 % skæres af i toppen
+  helt: .75, // viser 75 % af fotoets højde: 10 % skæres af i toppen og 15 % i bunden
   alt: 'Mathias Jensen med vinderbuket i Aalborg',
   pos: '68% 35%',
-  posBred: '50% 100%', // al beskæringen i toppen
-  luft: 'clamp(160px, 17vw, 280px)', // teksten lidt højere end på de andre sider
+  posBred: '50% 40%', // 10 / (10 + 15) = 40 %
+  luft: 'clamp(50px, 5.5vw, 100px)', // Kontakt har sin egen afstand
 })}
 
 <section class="sek">
