@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T12:17:58.841Z",
+ "opdateret": "2027-01-02T11:28:08.113Z",
  "traener": {
   "foedt": 1995,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -7,6 +7,15 @@
   "farver": "Grøn/sort"
  },
  "traenerStatistik": [
+  {
+   "aar": 2027,
+   "starter": 0,
+   "sejre": 0,
+   "toer": 0,
+   "treer": 0,
+   "procent": 0,
+   "praemier": 0
+  },
   {
    "aar": 2026,
    "starter": 9,
@@ -42,18 +51,18 @@
    "treer": 3,
    "procent": 4,
    "praemier": 57424
-  },
-  {
-   "aar": 2022,
-   "starter": 45,
-   "sejre": 6,
-   "toer": 7,
-   "treer": 4,
-   "procent": 13,
-   "praemier": 190200
   }
  ],
  "kuskStatistik": [
+  {
+   "aar": 2027,
+   "starter": 0,
+   "sejre": 0,
+   "toer": 0,
+   "treer": 0,
+   "procent": 0,
+   "praemier": 0
+  },
   {
    "aar": 2026,
    "starter": 184,
@@ -89,22 +98,13 @@
    "treer": 14,
    "procent": 10,
    "praemier": 230148
-  },
-  {
-   "aar": 2022,
-   "starter": 131,
-   "sejre": 13,
-   "toer": 16,
-   "treer": 12,
-   "procent": 10,
-   "praemier": 243228
   }
  ],
  "heste": [
   {
    "id": 651770,
    "navn": "Kasino",
-   "alder": 5,
+   "alder": 6,
    "koen": "Hingst",
    "foedt": "2021-04-08",
    "far": "Great Challenger (US)",
